@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickCart COD Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>QuickCart</h1>
+    <p>Fast shopping with <strong>Cash on Delivery</strong></p>
+  </header>
+
+  <main class="layout">
+    <section>
+      <h2>Products</h2>
+      <div id="product-list" class="products"></div>
+    </section>
+
+    <aside class="checkout-panel">
+      <h2>On‑Page Checkout</h2>
+      <div id="cart-items" class="cart-items"></div>
+
+      <div class="totals">
+        <p>Subtotal: <span id="subtotal">$0.00</span></p>
+        <p>Delivery Fee: <span id="delivery-fee">$5.00</span></p>
+        <p class="grand-total">Total: <span id="total">$5.00</span></p>
+      </div>
+
+      <form id="checkout-form">
+        <label>
+          Full Name
+          <input type="text" id="name" required />
+        </label>
+        <label>
+          Phone Number
+          <input type="tel" id="phone" required />
+        </label>
+        <label>
+          Delivery Address
+          <textarea id="address" rows="3" required></textarea>
+        </label>
+
+        <fieldset>
+          <legend>Payment Method</legend>
+          <label class="radio">
+            <input type="radio" name="payment" value="Cash on Delivery" checked />
+            Cash on Delivery (COD)
+          </label>
+        </fieldset>
+
+        <button type="submit" id="place-order">Place COD Order</button>
+      </form>
+
+      <p id="order-message" class="order-message"></p>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
