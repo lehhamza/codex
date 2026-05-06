@@ -1,0 +1,58 @@
+/*
+Theme Name: Basic Codex Theme
+Theme URI: https://example.com/basic-codex-theme
+Author: Codex
+Author URI: https://example.com
+Description: A minimal starter WordPress theme with basic template files.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: basic-codex-theme
+*/
+
+:root {
+  --bg: #f7f7f7;
+  --text: #1f2937;
+  --accent: #2563eb;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.site-header,
+.site-footer {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem;
+}
+
+.site-footer {
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 0;
+}
+
+.site-title {
+  margin: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.post {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--accent);
+}
